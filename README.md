@@ -8,6 +8,6 @@ I'm **Ana Sá Oliveira** and here is **my website**: https://ana.is-a.dev
 
 <a href="https://gitcolors.vercel.app" target="_blank" rel="noopener">
   <picture>
-    <img src="https://gitcolors.vercel.app/api/svg?username=a104437ana&color=4ac26b&theme=auto&mode=mono&preset=none&animate=false&emptyColor=neutral" width="846" height="132" style="height:auto" />
+    <img src="https://gitcolors.vercel.app/api/svg?username=a104437ana&color=4493f8&theme=auto&mode=mono&preset=none&animate=false&emptyColor=neutral" width="846" height="132" style="height:auto" />
   </picture>
 </a>
