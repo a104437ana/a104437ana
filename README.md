@@ -6,6 +6,8 @@ I'm **Ana Sá Oliveira** and here is **my website**: https://ana.is-a.dev
 
 **My open source contributions:** [readme-typing-svg](https://github.com/DenverCoder1/readme-typing-svg) ([issue](https://github.com/DenverCoder1/readme-typing-svg/issues/481) · [PR](https://github.com/DenverCoder1/readme-typing-svg/pull/482)); [developer-portfolios](https://github.com/emmabostian/developer-portfolios) ([PR](https://github.com/emmabostian/developer-portfolios/pull/2727));
 
+**My GitHub activity** (my garden):
+
 <a href="https://sakura-garden.vercel.app" target="_blank" rel="noopener">
  <picture>
   <source srcset="https://sakura-garden.vercel.app/api/svg?username=a104437ana&theme=kawaii-dark" media="(prefers-color-scheme: dark)" width="846" height="132" style="height:auto" />
